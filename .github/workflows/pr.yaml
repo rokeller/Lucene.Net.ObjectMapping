@@ -7,6 +7,9 @@ on:
 env:
   SLN: lucene.net.objectmapping.sln
 
+permissions:
+  contents: read
+
 jobs:
   build-test:
     runs-on: ubuntu-latest
